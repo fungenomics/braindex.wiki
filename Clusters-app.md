@@ -10,6 +10,12 @@ Users may upload `.txt`, `.csv`, `.tsv` files to the app.
 
 All `.txt` files provided to the app must have one gene on each line of the file. For `.csv` files and `.tsv` files, we recommend using the default separation (i.e. comma-separation or tab-separation respectively) between genes.
 
+### Gene input validation
+
+The app will display an error message if gene(s) provided as input do not match with any of the genes in the atlas. An error message with the unrecognized gene name should be displayed in this case instead of the relevant plots.
+
+**Note:** In the case of the timecourse tab, error messages are only displayed when selecting the unrecognized gene for display, since only one gene's plot can be shown at a time. In the case of the clusters ranked by expression tab, if the option for mean gene expression is off, only the first gene's plot is displayed, and therefore an error will only occur if the first gene is unrecognized.
+
 ### Troubleshooting gene list upload
 
 Please check the following specifications if you are having trouble uploading a gene list to the app:
