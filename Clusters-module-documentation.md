@@ -21,4 +21,5 @@ Please check the following specifications if you are having trouble uploading a 
 ## Bookmarking
 
 The braindex clusters app currently implements a URL bookmarking system, where the current state of the app is stored as variables within a URL. You can bookmark this URL or otherwise save it to preserve the current settings of the app.
+
 **Important note:** The URL bookmarking system only saves input genes from the textbox, and not the contents of uploaded gene lists. That is, if you saved the state of the app when it displayed genes from a gene list, you will need to upload the same file to the app once you have opened the URL.
