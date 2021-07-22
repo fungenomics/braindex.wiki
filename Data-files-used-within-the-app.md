@@ -1,8 +1,5 @@
 
 
-
-## Data files used within the app
-
 **NOTE**: No data is actually stored within the git repository.
 
 Each app uses various forms of processed data for the different visualizations
@@ -13,7 +10,7 @@ in which case the scripts are saved under `data/data_prep`.
 
 In order to keep track of the provenance of each file, each `data` directory contains a file called `data.json`,
 which is a human and machine readable description of all the files in each `data` directory,
-following the struture within the directory itself.
+following the structure within the directory itself.
 
 If the `data` directory is organized
 into sub-directories, the `data.json` file contains one object (wrapped in `{}`) per sub-directory, and
@@ -26,7 +23,7 @@ the format (feather file, `.Rds`, `.Rda`, or TSV), the name of the object or col
 
 Each file object must have one of the following properties:
 * `path`, path from the lab's project folder on Hydra or Beluga
-* `script`, path to the script which generated the file within this repoistory, from the `data` directory
+* `script`, path to the script which generated the file within this repository, from the `data` directory
 of the respective app
 
 Although the development of this app and addition of new data files is done in a 
