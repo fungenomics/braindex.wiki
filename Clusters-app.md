@@ -1,5 +1,3 @@
-# Sidebar inputs
-
 ## Gene list upload
 
 Users may choose to upload a list of genes instead of typing in gene names. Please use the toggle button below the gene input textbox to activate this mode.
