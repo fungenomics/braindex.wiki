@@ -1,12 +1,15 @@
-## Gene list upload
+# Input sidebar
 
-Users may choose to upload a list of genes instead of typing in gene names. Please use the toggle button below the gene input textbox to activate this mode.
+## Gene input
 
-### File type and formatting
+Users may choose to type desired gene names into the text box, or upload a list of genes. Please use the toggle button below the gene input textbox to activate the file upload mode.
 
-Users may upload `.txt`, `.csv`, `.tsv` files to the app. 
+### File type and formatting for gene list
 
-All `.txt` files provided to the app must have one gene on each line of the file. For `.csv` files and `.tsv` files, we recommend using the default separation (i.e. comma-separation or tab-separation respectively) between genes.
+Users may upload gene lists in `.txt`, `.csv`, or `.tsv` format.  
+
+All `.txt` files provided to the app must have one gene on each line of the file. 
+For `.csv` files and `.tsv` files, we recommend using the default separation (i.e. comma-separation or tab-separation respectively) between genes.
 
 ### Gene input validation
 
@@ -18,9 +21,9 @@ The app will display an error message if gene(s) provided as input do not match 
 
 Please check the following specifications if you are having trouble uploading a gene list to the app:
 
-* Please check the capitalization of your gene names. The app's input is case-sensitive and will only accept matching capitalizations. 
+* Please check the capitalization of your gene names. The app's input is case-sensitive and will only accept matching capitalizations. The required capitalization convention (common for mouse gene names) is to capitalize only the first letter of the gene name (e.g. "Pdgfra", not "PDGFRA")
 * Please check your file for whitespace. If you have included extra empty lines in your file, this may cause errors. Additionally, gene names containing whitespace (e.g. "Neurod2  " or "  Dlx1") will not be accepted by the app as it is whitespace-sensitive.
-* The app is built to read files encoded in `UTF-8` format. If your encoding is different (e.g. `Latin1`) the app may behave unexpectedly.
+* The app is built to read files encoded in `UTF-8` format. If your file encoding is different (e.g. `Latin1`) the app may behave unexpectedly.
 
 ## Bookmarking
 
