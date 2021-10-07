@@ -1,8 +1,12 @@
+Please note that this app is best viewed on a desktop or with landscape mode on a tablet computer. Some visualizations are large in width and may display unexpected behaviour on mobile devices.
+
 # Input sidebar
 
 ## Gene input
 
 Users may choose to type desired gene names into the text box, or upload a list of genes. Please use the toggle button below the gene input textbox to activate the file upload mode.
+
+<a href="url"><img src="https://github.com/fungenomics/braindex/blob/dev-bhavyaa/wiki/gene%20list%20toggle.gif" height = "300"></a>
 
 ### File type and formatting for gene list
 
