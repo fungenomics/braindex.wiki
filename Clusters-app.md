@@ -8,7 +8,11 @@ Users may choose to type desired gene names into the text box, or upload a list 
 
 <a href="url"><img src="https://github.com/fungenomics/braindex/blob/dev-bhavyaa/wiki/gene%20list%20toggle.gif" height = "300"></a>
 
-### File type and formatting for gene list
+### Text box gene entry
+
+Please note that while typing gene names into the text box, suggestions will appear in a drop-down menu below the text that you type. Suggested genes are from the gene annotation of this atlas, i.e. the genes that were investigated using single-cell RNA seq. However, some of these genes had no detected expression in the brain regions contained in the atlas, so there was no data collected on them. If you choose to query a gene that is in the annotation but not in the dataset, you will receive an error message.
+
+### Gene list file type and formatting 
 
 Users may upload gene lists in `.txt`, `.csv`, or `.tsv` format.  
 
@@ -17,7 +21,7 @@ For `.csv` files and `.tsv` files, we recommend using the default separation (i.
 
 ### Gene input validation
 
-The app will display an error message if gene(s) provided as input do not match with any of the genes in the atlas. An error message with the unrecognized gene name should be displayed in this case instead of the relevant plots.
+The app will display an error message if gene(s) provided as input do not match with any of the genes in the atlas. An error message with the unrecognized gene name should be displayed in this case instead of the relevant plots. In some cases, genes were present in the annotation of the atlas, but no data was collected on them. (See the **Text box gene entry** section above for more information.) In this case, you will receive a descriptive error describing this situation.
 
 **Note:** In the case of the timecourse tab, error messages are only displayed when selecting the unrecognized gene for display, since only one gene's plot can be shown at a time. In the case of the clusters ranked by expression tab, if the option for mean gene expression is off, only the first gene's plot is displayed, and therefore an error will only occur if the first gene is unrecognized.
 
